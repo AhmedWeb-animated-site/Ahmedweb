@@ -1,0 +1,142 @@
+:root {
+    --primary: #4f46e5;
+    --dark: #0f172a;
+    --gray: #64748b;
+    --bg: #f8fafc;
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+  }
+  
+  .dashboard {
+    display: flex;
+    min-height: 100vh;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    width: 240px;
+    background: var(--dark);
+    color: white;
+    padding: 30px 20px;
+  }
+  
+  .logo {
+    font-size: 22px;
+    margin-bottom: 40px;
+  }
+  
+  .menu {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .menu li {
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #cbd5f5;
+  }
+  
+  .menu li.active,
+  .menu li:hover {
+    background: var(--primary);
+    color: white;
+  }
+  
+  /* Main */
+  .main {
+    flex: 1;
+    padding: 30px;
+  }
+  
+  /* Topbar */
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .user img {
+    border-radius: 50%;
+  }
+  
+  /* Cards */
+  .stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  }
+  
+  .stat-card p {
+    color: var(--gray);
+    margin-bottom: 10px;
+  }
+  
+  .stat-card h3 {
+    margin: 0;
+  }
+  
+  .up {
+    color: green;
+    font-weight: 600;
+  }
+  
+  .down {
+    color: red;
+    font-weight: 600;
+  }
+  
+  .card-box {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  }
+  
+  /* Chart */
+  .chart {
+    display: flex;
+    gap: 10px;
+    height: 200px;
+    align-items: flex-end;
+    margin-top: 20px;
+  }
+  
+  .bar {
+    flex: 1;
+    background: var(--primary);
+    border-radius: 6px;
+    animation: grow 1s ease;
+  }
+  
+  @keyframes grow {
+    from { height: 0; }
+  }
+  
+  /* Activity */
+  .activity {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .activity li {
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
